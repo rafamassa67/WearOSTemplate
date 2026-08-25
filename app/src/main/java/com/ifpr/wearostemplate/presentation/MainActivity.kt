@@ -137,8 +137,8 @@ class MainActivity : ComponentActivity() {
         txtDistancia = findViewById(R.id.txtDistancia)
         txtRitmo = findViewById(R.id.txtRitmo)
 
-        btnStart = findViewById(R.id.btnStart)
-        btnStop = findViewById(R.id.btnStop)
+        btnStart = findViewById(R.id.btnIniciar)
+        btnStop = findViewById(R.id.btnParar)
         btnPerfil = findViewById(R.id.btnPerfil)
 
         // -----------------------------------------------------
